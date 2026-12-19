@@ -1,0 +1,75 @@
+[build-system]
+requires = ["hatchling>=1.21.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vciy"
+version = "0.1.0"
+description = "Zero-dependency deterministic CVE client, CISA KEV precedence router, and offline RFC 8785 SHA-256 OpenVEX/CycloneDX/VDR receipt verifier."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [
+  { name = "Voxell, Inc.", email = "security@voxell.ai" }
+]
+keywords = [
+  "cve",
+  "cisa-kev",
+  "openvex",
+  "cyclonedx",
+  "vex",
+  "vdr",
+  "sbom",
+  "cvss",
+  "epss",
+  "rfc8785",
+  "vulnerability-management",
+  "appsec",
+  "mcp",
+  "vciy",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.scripts]
+vciy = "vciy.cli:main"
+
+[project.urls]
+Homepage = "https://vciy.com"
+Verifier = "https://vciy.com/verify"
+API = "https://vciy.com/api"
+Leaderboard = "https://vciy.com/leaderboard"
+Advisories = "https://vciy.com/advisories"
+Scoreboard = "https://vciy.com/scoreboard"
+Disagreements = "https://vciy.com/disagreements"
+Trust = "https://vciy.com/trust"
+Repository = "https://github.com/VoxellInc/vciy-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vciy"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src/vciy/**",
+  "tests/**",
+  "README.md",
+  "LICENSE",
+  "pyproject.toml",
+]
