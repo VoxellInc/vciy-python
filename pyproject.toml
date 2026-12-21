@@ -53,14 +53,16 @@ vciy = "vciy.cli:main"
 
 [project.urls]
 Homepage = "https://vciy.com"
-Verifier = "https://vciy.com/verify"
-API = "https://vciy.com/api"
-Leaderboard = "https://vciy.com/leaderboard"
-Advisories = "https://vciy.com/advisories"
-Scoreboard = "https://vciy.com/scoreboard"
+Documentation = "https://vciy.com/api"
+"Receipt Verifier" = "https://vciy.com/verify"
+"MCP Server" = "https://vciy.com/mcp"
+"Safety Leaderboard" = "https://vciy.com/leaderboard"
 Disagreements = "https://vciy.com/disagreements"
+"OpenVEX Audit" = "https://vciy.com/vex"
+Advisories = "https://vciy.com/advisories"
 Trust = "https://vciy.com/trust"
 Repository = "https://github.com/VoxellInc/vciy-python"
+Issues = "https://github.com/VoxellInc/vciy-python/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/vciy"]
